@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khaleesi</title>
+  <style>
+    @font-face {
+      font-family: Khaleesi;
+      src: url("./Khaleesi.woff2") format("woff2");
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: dark;
+      color: #f7eadb;
+      background: #1b1716;
+      font-family: system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-block-size: 100vh;
+      background: radial-gradient(ellipse at 70% 0%, #442820, transparent 65%);
+    }
+
+    main {
+      max-inline-size: 64rem;
+      margin-inline: auto;
+      padding: clamp(2rem, 8vw, 6rem) clamp(1.25rem, 5vw, 4rem);
+    }
+
+    h1 {
+      margin: 0;
+      font: 400 clamp(4rem, 13vw, 8rem)/.95 Georgia, serif;
+      letter-spacing: -.06em;
+    }
+
+    header p { color: #d7b8a3; }
+
+    .editor {
+      margin-block: 2rem 1rem;
+      padding: 1.25rem;
+      border: 1px solid #705447;
+      border-radius: 1rem;
+      background: #211a18;
+    }
+
+    #effect { accent-color: #f5ad79; }
+    label { cursor: pointer; }
+
+    textarea {
+      display: block;
+      inline-size: 100%;
+      min-block-size: 14rem;
+      padding: 1.25rem 0;
+      margin-block-start: 1rem;
+      border: 0;
+      border-block-start: 1px solid #705447;
+      border-radius: 0;
+      resize: vertical;
+      field-sizing: content;
+      color: inherit;
+      background: transparent;
+      font: clamp(1.25rem, 4vw, 2.5rem)/1.5 Khaleesi, monospace;
+      font-feature-settings: "calt" 0;
+    }
+
+    #effect:checked ~ textarea { font-feature-settings: "calt" 1; }
+    :focus-visible { outline: 2px solid #f5ad79; outline-offset: 4px; }
+    #copy-note { color: #d7b8a3; }
+    a { color: #f5ad79; text-underline-offset: .25em; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Khaleesi</h1>
+      <p>Шрифт, который передразнивает. Без использования JavaScript, передразнивание встроено в сам шрифт.</p>
+    </header>
+    <div class="editor">
+      <input id="effect" type="checkbox" checked>
+      <label for="effect">Включить передразнивание</label>
+      <textarea aria-label="Текст для передразнивания" aria-describedby="copy-note" spellcheck="false">Дерись за меня дракон!</textarea>
+    </div>
+    <p id="copy-note">При копировании сохраняется исходный текст.</p>
+    <a href="./Khaleesi.woff2" download>Скачать WOFF2</a>
+  </main>
+</body>
+</html>
