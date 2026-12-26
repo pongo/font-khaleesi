@@ -2,6 +2,8 @@
 
 Кириллический OpenType-шрифт по правилам `khaleesi.py`. Строка «Дерись за меня дракон!» выглядит как «Диись за миня даконь!». В поле ввода и при копировании сохраняется исходная строка.
 
+<img width="865" height="245" alt="font-khaleesi" src="https://github.com/user-attachments/assets/a430e09d-2820-44ee-9cea-5f1f80df8250" />
+
 Откройте `index.html` в браузере или запустите `python -m http.server 8000` и откройте <http://localhost:8000>. Демо использует `Khaleesi.woff2` и CSS. Переключатель включает и выключает контекстные замены `calt`.
 
 ## Сборка и проверка
